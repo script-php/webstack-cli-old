@@ -13,16 +13,54 @@ A comprehensive command-line tool for managing a complete web development stack 
 
 ## Installation
 
-1. Clone or download this repository
-2. Build the binary:
-   ```bash
-   go build -o webstack
-   ```
-3. Make it executable and move to system path:
-   ```bash
-   sudo chmod +x webstack
-   sudo mv webstack /usr/local/bin/
-   ```
+### Quick Install (CLI Tool Only)
+
+For most users who want to manually manage their web stack:
+```bash
+curl -fsSL https://your-domain.com/install-cli.sh | sudo bash
+```
+
+### Install with Service Integration
+
+For automated management with systemd service and cron jobs:
+```bash
+curl -fsSL https://your-domain.com/install.sh | sudo bash
+```
+
+### Alternative Installation Methods
+
+#### GitHub Releases
+```bash
+# Download latest release
+wget https://github.com/yourusername/webstack-cli/releases/latest/download/webstack-linux-amd64
+chmod +x webstack-linux-amd64
+sudo mv webstack-linux-amd64 /usr/local/bin/webstack
+```
+
+#### APT Repository (Ubuntu/Debian)
+```bash
+curl -fsSL https://your-domain.com/install-apt.sh | sudo bash
+sudo apt install webstack-cli
+```
+
+#### Snap Package
+```bash
+sudo snap install webstack-cli --classic
+```
+
+#### Build from Source
+```bash
+git clone https://github.com/yourusername/webstack-cli.git
+cd webstack-cli
+make build
+sudo make install
+```
+
+#### Docker
+```bash
+docker pull your-registry/webstack-cli:latest
+docker run --rm -it your-registry/webstack-cli:latest --help
+```
 
 ## Usage
 
